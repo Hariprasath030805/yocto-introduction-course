@@ -1,0 +1,6 @@
+export CROSS_COMPILE=aarch64-linux-gnu-
+make clean
+make
+file hello libmessage.so
+${CROSS_COMPILE}readelf -d hello libmessage.so
+${CROSS_COMPILE}readelf --dyn-syms -W hello libmessage.so
