@@ -1,1 +1,2 @@
 Hello from a shared library!
+Command: ./hello
